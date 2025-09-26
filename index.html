@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NMFI | National Military Forces Indonesia</title>
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts & custom CSS -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+    .military-border {
+      border-image: linear-gradient(45deg, #4a5568, #2d3748) 1;
+      border-width: 3px;
+      border-style: solid;
+    }
+    .rank-badge {
+      background: radial-gradient(circle, #4a5568 0%, #2d3748 100%);
+      box-shadow: 0 0 15px rgba(74, 85, 104, 0.5);
+    }
+    .btn-pulse:hover { animation: pulse 1.5s infinite; }
+    @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+    .embed-placeholder { width: 100%; height: 24rem; }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-gray-800 shadow-lg military-border">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <div class="rank-badge w-12 h-12 rounded-full flex items-center justify-center">
+          <i data-feather="shield" class="text-yellow-500"></i>
+        </div>
+        <h1 class="text-2xl font-bold font-orbitron text-yellow-500">NMFI</h1>
+      </div>
+      <nav class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-300 hover:text-yellow-500 transition duration-300 font-semibold">HOME</a>
+        <a href="#about" class="text-gray-300 hover:text-yellow-500 transition duration-300 font-semibold">TENTANG</a>
+        <a href="#game" class="text-gray-300 hover:text-yellow-500 transition duration-300 font-semibold">GAME</a>
+        <a href="#join" class="text-gray-300 hover:text-yellow-500 transition duration-300 font-semibold">BERGABUNG</a>
+      </nav>
+      <button class="md:hidden text-gray-300">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="relative h-screen flex items-center justify-center bg-gray-900 overflow-hidden">
+    <div id="vanta-bg" class="absolute inset-0"></div>
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+    <div class="container mx-auto px-4 z-10 text-center">
+      <div class="max-w-3xl mx-auto">
+        <div class="rank-badge w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-6">
+          <i data-feather="award" class="text-yellow-500 text-4xl"></i>
+        </div>
+        <h1 class="text-5xl md:text-6xl font-bold mb-6 font-orbitron text-yellow-500">NATIONAL MILITARY FORCES INDONESIA</h1>
+        <p class="text-xl mb-10 text-gray-300">Komunitas militer Roblox paling disiplin dan strategis</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="https://www.roblox.com/games/1234567890" target="_blank" class="btn-pulse bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-4 px-8 rounded-lg transition duration-300 text-lg flex items-center justify-center gap-2">
+            <i data-feather="play"></i> GABUNG GAME
+          </a>
+          <a href="https://discord.gg/FJUWxcrt" target="_blank" class="btn-pulse bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-8 rounded-lg transition duration-300 text-lg flex items-center justify-center gap-2">
+            <i data-feather="message-square"></i> DISCORD
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-800">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4 font-orbitron text-yellow-500">TENTANG KAMI</h2>
+        <div class="w-24 h-1 bg-yellow-500 mx-auto"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="mb-8">
+            <div class="flex items-center mb-4">
+              <div class="rank-badge w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                <i data-feather="flag" class="text-yellow-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold">Sejarah Kami</h3>
+            </div>
+            <p class="text-gray-300">Didirikan pada tahun 2018, NMFI | National Military Forces Indonesia dimulai sebagai kelompok kecil dengan tujuan melatih kedisiplinan, strategi, dan kerja sama. Seiring berjalannya waktu, kami berkembang menjadi organisasi besar dengan ratusan anggota aktif.</p>
+          </div>
+
+          <div class="mb-8">
+            <div class="flex items-center mb-4">
+              <div class="rank-badge w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                <i data-feather="users" class="text-yellow-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold">Kepemimpinan</h3>
+            </div>
+            <p class="text-gray-300">Struktur komando kami mengikuti organisasi militer dunia nyata, dengan pemimpin berpengalaman dalam strategi, latihan, dan operasi. Sistem ini memastikan keteraturan, kedisiplinan, serta peluang bagi anggota untuk naik pangkat.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="mb-8">
+            <div class="flex items-center mb-4">
+              <div class="rank-badge w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                <i data-feather="star" class="text-yellow-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold">Fitur Unik</h3>
+            </div>
+            <p class="text-gray-300">Kami menawarkan sesi pelatihan mingguan, misi simulasi, serta latihan taktis yang dirancang untuk meningkatkan keterampilan militer virtual. Selain itu, anggota juga mendapatkan pengalaman mendalam dalam organisasi bergaya militer.</p>
+          </div>
+
+          <div>
+            <div class="flex items-center mb-4">
+              <div class="rank-badge w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                <i data-feather="gift" class="text-yellow-500"></i>
+              </div>
+              <h3 class="text-2xl font-bold">Keuntungan Anggota</h3>
+            </div>
+            <p class="text-gray-300">Anggota menikmati akses eksklusif ke item dalam game, peluang promosi pangkat, serta hak istimewa dalam event khusus. Bergabung dengan NMFI | National Military Forces Indonesia berarti menjadi bagian dari komunitas yang solid dan disiplin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Game Section -->
+  <section id="game" class="py-20 bg-gray-900">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4 font-orbitron text-yellow-500">GAME KAMI</h2>
+        <div class="w-24 h-1 bg-yellow-500 mx-auto"></div>
+      </div>
+      <!-- isi game biar tetap sama, bisa diterjemahin kalau perlu -->
+    </div>
+  </section>
+
+  <!-- Join Section -->
+  <section id="join" class="py-20 bg-gray-800">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4 font-orbitron text-yellow-500">BERGABUNG</h2>
+        <div class="w-24 h-1 bg-yellow-500 mx-auto"></div>
+      </div>
+
+      <div class="max-w-3xl mx-auto">
+        <div class="bg-gray-900 p-8 rounded-lg military-border text-center">
+          <div class="flex items-center justify-center mb-6">
+            <div class="rank-badge w-12 h-12 rounded-full flex items-center justify-center mr-4"><i data-feather="disc" class="text-yellow-500"></i></div>
+            <h3 class="text-2xl font-bold">Komunitas Discord</h3>
+          </div>
+          <p class="text-gray-300 mb-6">Discord adalah pusat komunitas kami, tempat anggota berkomunikasi, berkoordinasi, dan membangun persaudaraan militer virtual.</p>
+          <a href="https://discord.gg/FJUWxcrt" target="_blank" class="btn-pulse bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg inline-flex items-center gap-2"><i data-feather="message-square"></i> GABUNG DISCORD</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof feather !== 'undefined') { feather.replace(); }
+      if (typeof VANTA !== 'undefined' && VANTA.NET) {
+        try {
+          VANTA.NET({
+            el: "#vanta-bg",
+            color: 0x4a5568,
+            backgroundColor: 0x000000,
+            points: 12.00,
+            maxDistance: 20.00,
+            spacing: 20.00
+          });
+        } catch (e) { console.warn('Vanta init failed', e); }
+      }
+    });
+  </script>
+</body>
+</html>
